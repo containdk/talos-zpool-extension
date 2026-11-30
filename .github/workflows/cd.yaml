@@ -61,7 +61,7 @@ jobs:
       packages: write
       id-token: write
       attestations: write
-    uses: neticdk/shared-github-actions/.github/workflows/container-cd.yaml@90e7036c2d38527b2efa8eaf8e0120a6574cc92e # v1.1.0
+    uses: neticdk/shared-github-actions/.github/workflows/container-cd.yaml@65e307271863cd20869184aabb017878358eddae # v1.3.0
     with:
       image: ghcr.io/containdk/talos-zpool-extension
       tags: |
